@@ -74,3 +74,18 @@
 .s{
   width: 130px;
 }
+.d{
+    padding: 50px 30px;
+    position: relative;
+}
+.f{
+    display: flex;
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 95%;
+    background-color: rgba(33, 33, 33, 1);
+    color: white;
+}
+.g{
+    left: 0px;
+}
